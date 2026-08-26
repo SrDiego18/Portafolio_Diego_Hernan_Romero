@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Portafolio personal de Diego Hernán Romero, estudiante de Ingeniería de Software."
+    >
+    <title>Diego Hernán Romero | Portafolio</title>
+    <link rel="icon" href="img/logo-umb.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a class="salto-contenido" href="#contenido-principal">
+        Saltar al contenido principal
+    </a>
+
+    <header class="encabezado">
+        <div class="encabezado__interior">
+            <div class="marca">
+                <img
+                    class="marca__logo"
+                    src="img/logo-umb.png"
+                    alt="Logo de la Universidad Manuela Beltrán"
+                    width="78"
+                    height="103"
+                >
+
+                <div class="marca__texto">
+                    <p class="etiqueta-superior">PORTAFOLIO / INGENIERÍA DE SOFTWARE</p>
+                    <h1>Diego Hernán Romero</h1>
+                    <p class="subtitulo">
+                        Código, ideas y aprendizaje convertidos en proyectos.
+                    </p>
+                </div>
+            </div>
+
+            <div class="estado" aria-label="Estado académico">
+                <span class="estado__punto" aria-hidden="true"></span>
+                Aprendiendo y construyendo
+            </div>
+        </div>
+
+        <nav class="navegacion" aria-label="Navegación principal">
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido-principal" class="contenedor-flex">
+        <section id="sobre-mi" class="panel columna perfil">
+            <p class="numero-seccion">01 / PERFIL</p>
+            <h2>Sobre mí</h2>
+
+            <p class="texto-destacado">
+                Soy estudiante de Ingeniería de Software y disfruto aprender
+                construyendo soluciones que pueda probar, mejorar y compartir.
+            </p>
+
+            <p>
+                Este portafolio reúne parte de mi proceso académico y muestra
+                cómo aplico programación, organización del código y control de
+                versiones en proyectos reales de clase.
+            </p>
+
+            <div class="terminal" aria-label="Resumen del perfil en formato visual de terminal">
+                <div class="terminal__barra" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                </div>
+                <div class="terminal__contenido">
+                    <p><span class="prompt">&gt;</span> perfil.nombre</p>
+                    <p class="respuesta">"Diego Hernán Romero"</p>
+
+                    <p><span class="prompt">&gt;</span> perfil.area</p>
+                    <p class="respuesta">"Ingeniería de Software"</p>
+
+                    <p><span class="prompt">&gt;</span> perfil.enfoque</p>
+                    <p class="respuesta">"Aprender haciendo"</p>
+                </div>
+            </div>
+
+            <blockquote>
+                “Cada proyecto es una oportunidad para entender mejor cómo
+                funciona el software.”
+            </blockquote>
+        </section>
+
+        <section id="proyectos" class="panel columna proyectos">
+            <div class="seccion-cabecera">
+                <div>
+                    <p class="numero-seccion">02 / PROYECTOS</p>
+                    <h2>Trabajo destacado</h2>
+                </div>
+                <span class="contador" aria-label="Dos proyectos publicados">02</span>
+            </div>
+
+            <article class="proyecto">
+                <div class="proyecto__cabecera">
+                    <span class="proyecto__indice" aria-hidden="true">A</span>
+                    <div>
+                        <p class="proyecto__tipo">JAVA · REDES · CONCURRENCIA</p>
+                        <h3>ChatProject — Guía 8</h3>
+                    </div>
+                </div>
+
+                <p>
+                    Aplicación de chat cliente-servidor desarrollada en Java.
+                    Utiliza Sockets TCP para la comunicación, hilos para atender
+                    varios clientes al mismo tiempo y una interfaz gráfica con Swing.
+                </p>
+
+                <ul class="etiquetas" aria-label="Tecnologías del proyecto">
+                    <li>Java</li>
+                    <li>Sockets</li>
+                    <li>Threads</li>
+                    <li>Swing</li>
+                    <li>Git</li>
+                </ul>
+
+                <a
+                    class="boton-enlace"
+                    href="https://github.com/SrDiego18/ChatProject_Guia8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Abrir ChatProject Guía 8 en GitHub en una nueva pestaña"
+                >
+                    Ver repositorio <span aria-hidden="true">↗</span>
+                </a>
+            </article>
+
+            <article class="proyecto">
+                <div class="proyecto__cabecera">
+                    <span class="proyecto__indice" aria-hidden="true">B</span>
+                    <div>
+                        <p class="proyecto__tipo">PROGRAMACIÓN ORIENTADA A OBJETOS</p>
+                        <h3>Laboratorio 5 — Figuras POO</h3>
+                    </div>
+                </div>
+
+                <p>
+                    Práctica académica enfocada en aplicar programación orientada
+                    a objetos mediante el modelado de figuras, organizando la
+                    solución como un proyecto reutilizable y versionado en GitHub.
+                </p>
+
+                <ul class="etiquetas" aria-label="Conceptos del proyecto">
+                    <li>POO</li>
+                    <li>Modelado</li>
+                    <li>Java</li>
+                    <li>GitHub</li>
+                </ul>
+
+                <a
+                    class="boton-enlace"
+                    href="https://github.com/SrDiego18/Laboratorio5_FigurasPOO"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Abrir Laboratorio 5 Figuras POO en GitHub en una nueva pestaña"
+                >
+                    Ver repositorio <span aria-hidden="true">↗</span>
+                </a>
+            </article>
+        </section>
+
+        <aside class="panel columna lateral" aria-label="Habilidades y contacto">
+            <section id="habilidades">
+                <p class="numero-seccion">03 / TOOLBOX</p>
+                <h2>Habilidades</h2>
+
+                <p class="texto-secundario">
+                    Tecnologías que hacen parte de mi formación actual.
+                </p>
+
+                <ul class="habilidades">
+                    <li>
+                        <span>HTML</span>
+                        <small>Estructura semántica</small>
+                    </li>
+                    <li>
+                        <span>CSS</span>
+                        <small>Diseño y Flexbox</small>
+                    </li>
+                    <li>
+                        <span>Java</span>
+                        <small>POO y aplicaciones</small>
+                    </li>
+                    <li>
+                        <span>Python</span>
+                        <small>Lógica y desarrollo</small>
+                    </li>
+                    <li>
+                        <span>Git / GitHub</span>
+                        <small>Control de versiones</small>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="contacto" class="contacto">
+                <p class="numero-seccion">04 / CONTACTO</p>
+                <h2>Hablemos</h2>
+
+                <p class="texto-secundario">
+                    Puedes dejar un mensaje desde este formulario.
+                </p>
+
+                <form action="#" method="post">
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="correo">Correo electrónico</label>
+                        <input
+                            type="email"
+                            id="correo"
+                            name="correo"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="5"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit">Enviar mensaje</button>
+                </form>
+
+                <p class="github-contacto">
+                    GitHub:
+                    <a
+                        href="https://github.com/SrDiego18"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >@SrDiego18</a>
+                </p>
+            </section>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="footer__interior">
+            <div>
+                <p class="footer__nombre">Diego Hernán Romero</p>
+                <p>Portafolio académico · Ingeniería de Software</p>
+            </div>
+
+            <nav aria-label="Navegación del pie de página">
+                <a href="#contenido-principal">Volver arriba ↑</a>
+            </nav>
+        </div>
+
+        <p class="footer__legal">
+            &copy; 2026 Diego Hernán Romero. Proyecto académico desarrollado con HTML5 y CSS Flexbox.
+        </p>
+    </footer>
+</body>
+</html>

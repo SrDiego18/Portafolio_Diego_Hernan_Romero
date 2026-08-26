@@ -1,0 +1,636 @@
+/* ==========================================================
+   PORTAFOLIO DE DIEGO HERNÁN ROMERO
+   HTML5 SEMÁNTICO + CSS FLEXBOX
+   Diseño propio inspirado en una interfaz de desarrollo
+   ========================================================== */
+
+/* ---------- Variables ---------- */
+:root {
+    --rojo-umb: #b40019;
+    --rojo-oscuro: #820013;
+    --negro: #111318;
+    --grafito: #1a1d24;
+    --gris: #5f6673;
+    --gris-claro: #e7e8eb;
+    --fondo: #f4f3f0;
+    --blanco: #ffffff;
+    --verde: #23b26d;
+    --radio: 18px;
+}
+
+/* ---------- Base ---------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    color: var(--negro);
+    background:
+        linear-gradient(rgba(17, 19, 24, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(17, 19, 24, 0.035) 1px, transparent 1px),
+        var(--fondo);
+    background-size: 28px 28px;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+:focus-visible {
+    outline: 3px solid var(--rojo-umb);
+    outline-offset: 3px;
+}
+
+/* ---------- Enlace de accesibilidad ---------- */
+.salto-contenido {
+    position: absolute;
+    top: 0;
+    left: -9999px;
+    z-index: 1000;
+    padding: 0.8rem 1rem;
+    background: var(--blanco);
+    color: var(--negro);
+    border: 2px solid var(--rojo-umb);
+    font-weight: 700;
+}
+
+.salto-contenido:focus {
+    left: 1rem;
+    top: 1rem;
+}
+
+/* ---------- Header ---------- */
+.encabezado {
+    color: var(--blanco);
+    background: var(--negro);
+    border-bottom: 5px solid var(--rojo-umb);
+}
+
+.encabezado__interior {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 1.4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.25rem;
+}
+
+.marca {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.marca__logo {
+    flex: 0 0 auto;
+    width: 64px;
+    height: auto;
+    padding: 0.45rem;
+    background: var(--blanco);
+    border-radius: 12px;
+}
+
+.marca__texto {
+    min-width: 0;
+}
+
+.etiqueta-superior {
+    margin-bottom: 0.25rem;
+    color: #d7d9df;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+}
+
+h1 {
+    max-width: 800px;
+    font-size: clamp(1.85rem, 5vw, 3.2rem);
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+}
+
+.subtitulo {
+    margin-top: 0.5rem;
+    color: #c8cbd2;
+    font-size: 1rem;
+}
+
+.estado {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.55rem 0.8rem;
+    border: 1px solid #383c47;
+    border-radius: 999px;
+    color: #e8e8eb;
+    background: var(--grafito);
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.estado__punto {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--verde);
+    box-shadow: 0 0 0 4px rgba(35, 178, 109, 0.13);
+}
+
+.navegacion {
+    border-top: 1px solid #30333a;
+}
+
+.navegacion ul {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 0.7rem 1.25rem;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.45rem;
+    overflow-x: auto;
+}
+
+.navegacion a {
+    display: inline-block;
+    white-space: nowrap;
+    padding: 0.55rem 0.78rem;
+    color: #e8e9ed;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.navegacion a:hover {
+    color: var(--blanco);
+    background: #2a2d35;
+}
+
+/* ---------- Layout principal: MÓVIL (< 600px) ---------- */
+.contenedor-flex {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 1rem;
+}
+
+.columna {
+    min-width: 0;
+}
+
+.panel {
+    padding: 1.35rem;
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid #dedfe3;
+    border-radius: var(--radio);
+}
+
+.numero-seccion {
+    margin-bottom: 0.35rem;
+    color: var(--rojo-umb);
+    font-size: 0.72rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+}
+
+h2 {
+    margin-bottom: 1rem;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+}
+
+h3 {
+    font-size: 1.08rem;
+    line-height: 1.25;
+}
+
+.texto-destacado {
+    margin-bottom: 0.9rem;
+    font-size: 1.08rem;
+    font-weight: 650;
+}
+
+.texto-secundario {
+    color: var(--gris);
+    font-size: 0.93rem;
+}
+
+/* ---------- Perfil ---------- */
+.perfil > p:not(.numero-seccion) {
+    margin-bottom: 0.85rem;
+}
+
+.terminal {
+    margin: 1.3rem 0;
+    overflow: hidden;
+    color: #f4f4f5;
+    background: var(--negro);
+    border: 1px solid #323640;
+    border-radius: 14px;
+}
+
+.terminal__barra {
+    padding: 0.75rem 0.8rem;
+    display: flex;
+    gap: 0.4rem;
+    background: #20232a;
+    border-bottom: 1px solid #31353e;
+}
+
+.terminal__barra span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #737987;
+}
+
+.terminal__barra span:first-child {
+    background: var(--rojo-umb);
+}
+
+.terminal__contenido {
+    padding: 1rem;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.82rem;
+}
+
+.terminal__contenido p {
+    margin-bottom: 0.3rem;
+}
+
+.prompt {
+    color: #ff536a;
+}
+
+.respuesta {
+    padding-left: 1rem;
+    color: #a9e6c7;
+}
+
+blockquote {
+    padding: 0.95rem 1rem;
+    color: #3f444e;
+    background: #f7f7f8;
+    border-left: 4px solid var(--rojo-umb);
+    border-radius: 0 10px 10px 0;
+    font-style: italic;
+}
+
+/* ---------- Proyectos ---------- */
+.seccion-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.contador {
+    min-width: 48px;
+    height: 48px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--blanco);
+    background: var(--rojo-umb);
+    border-radius: 12px;
+    font-weight: 900;
+}
+
+.proyecto {
+    margin-top: 1rem;
+    padding: 1.1rem;
+    border: 1px solid var(--gris-claro);
+    border-radius: 14px;
+    background: #fafafa;
+}
+
+.proyecto + .proyecto {
+    margin-top: 1rem;
+}
+
+.proyecto__cabecera {
+    margin-bottom: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.proyecto__indice {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 auto;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    color: var(--rojo-umb);
+    background: #fff0f2;
+    border: 1px solid #f1c3ca;
+    font-weight: 900;
+}
+
+.proyecto__tipo {
+    margin-bottom: 0.15rem;
+    color: var(--gris);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+
+.proyecto > p {
+    color: #3d424c;
+    font-size: 0.94rem;
+}
+
+.etiquetas {
+    margin: 0.9rem 0 1rem;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+}
+
+.etiquetas li {
+    padding: 0.28rem 0.55rem;
+    color: #474c55;
+    background: var(--blanco);
+    border: 1px solid #d9dbe0;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.boton-enlace {
+    min-height: 44px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.68rem 0.85rem;
+    color: var(--blanco);
+    background: var(--negro);
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 800;
+}
+
+.boton-enlace:hover {
+    background: var(--rojo-umb);
+}
+
+/* ---------- Habilidades ---------- */
+.habilidades {
+    margin-top: 1rem;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.habilidades li {
+    padding: 0.75rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    border-bottom: 1px solid var(--gris-claro);
+}
+
+.habilidades li:last-child {
+    border-bottom: 0;
+}
+
+.habilidades span {
+    font-weight: 850;
+}
+
+.habilidades small {
+    color: var(--gris);
+}
+
+/* ---------- Contacto ---------- */
+.contacto {
+    margin-top: 2rem;
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--gris-claro);
+}
+
+form {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+label {
+    font-size: 0.86rem;
+    font-weight: 800;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.72rem 0.78rem;
+    color: var(--negro);
+    background: var(--blanco);
+    border: 1px solid #c9ccd3;
+    border-radius: 9px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    border-color: var(--rojo-umb);
+}
+
+button {
+    min-height: 46px;
+    padding: 0.75rem 1rem;
+    color: var(--blanco);
+    background: var(--rojo-umb);
+    border: 0;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 850;
+}
+
+button:hover {
+    background: var(--rojo-oscuro);
+}
+
+.github-contacto {
+    margin-top: 1rem;
+    color: var(--gris);
+    font-size: 0.88rem;
+}
+
+.github-contacto a {
+    color: var(--rojo-umb);
+    font-weight: 800;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    margin-top: 1rem;
+    color: #d8dae0;
+    background: var(--negro);
+    border-top: 5px solid var(--rojo-umb);
+}
+
+.footer__interior {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 1.4rem 1.25rem 0.8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.9rem;
+}
+
+.footer__nombre {
+    color: var(--blanco);
+    font-weight: 850;
+}
+
+footer nav a {
+    display: inline-block;
+    min-height: 44px;
+    padding: 0.65rem 0.8rem;
+    color: var(--blanco);
+    border: 1px solid #3a3e47;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+footer nav a:hover {
+    border-color: var(--rojo-umb);
+}
+
+.footer__legal {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 0 1.25rem 1.4rem;
+    color: #959aa5;
+    font-size: 0.78rem;
+}
+
+/* ==========================================================
+   BREAKPOINT 2 — TABLETA (600px a 899px)
+   Flexbox pasa de una columna a una composición de dos columnas.
+   ========================================================== */
+@media (min-width: 600px) {
+    .encabezado__interior {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .contenedor-flex {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 1.6rem;
+        gap: 1.2rem;
+    }
+
+    .perfil {
+        flex: 1 1 100%;
+    }
+
+    .proyectos,
+    .lateral {
+        flex: 1 1 calc(50% - 0.6rem);
+    }
+
+    .footer__interior {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+/* ==========================================================
+   BREAKPOINT 3 — ESCRITORIO (900px en adelante)
+   Tres columnas reales usando Flexbox.
+   ========================================================== */
+@media (min-width: 900px) {
+    .contenedor-flex {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: flex-start;
+        padding: 2rem 1.25rem 2.4rem;
+        gap: 1.25rem;
+    }
+
+    .perfil {
+        flex: 0 1 28%;
+    }
+
+    .proyectos {
+        flex: 1 1 44%;
+    }
+
+    .lateral {
+        flex: 0 1 28%;
+    }
+}
+
+/* ---------- Ajustes para pantallas amplias ---------- */
+@media (min-width: 1150px) {
+    .panel {
+        padding: 1.6rem;
+    }
+
+    .encabezado__interior {
+        padding-top: 2.4rem;
+        padding-bottom: 1.8rem;
+    }
+}
+
+/* ---------- Preferencia de movimiento reducido ---------- */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
